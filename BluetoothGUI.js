@@ -43,21 +43,21 @@ function setup() {
   connectButton.size(100,50);
   connectButton.style('background-color', '#aaa')
   
-  const HandMovement = createButton('Hand Movement Follower');
-  HandMovement.mousePressed(HandMovement);
-  HandMovement.position(windowWidth/2-75, windowHeight/2-75);
-  HandMovement.size(150,150);
+  const handMovement = createButton('Hand Movement Follower');
+  handMovement.mousePressed(HandMovement);
+  handMovement.position(windowWidth/2-75, windowHeight/2-75);
+  handMovement.size(150,150);
   
   const LineFollower = createButton('Line Follower');
   LineFollower.mousePressed(LineFollow);
-  LineFollower.position(HandMovement.x-170, windowHeight/2-75);
+  LineFollower.position(handMovement.x-170, windowHeight/2-75);
   LineFollower.size(150,150);
 
   
 
   const voiceControl = createButton('Voice Control');
   voiceControl.mousePressed(VoiceControl);
-  voiceControl.position(HandMovement.x+170, windowHeight/2-75);
+  voiceControl.position(handMovement.x+170, windowHeight/2-75);
   voiceControl.size(150,150);
   
   millisecondTimerStart = millis();
